@@ -75,7 +75,7 @@ Mindset      Lernen, bauen, verbessern, wiederholen
   </tr>
   <tr>
     <td><strong>Professional Growth</strong></td>
-    <td>Ich will mich technisch und persoenlich weiterentwickeln und langfristig starke Software bauen.</td>
+    <td>Ich will mich technisch und persönlich weiterentwickeln und langfristig starke Software bauen.</td>
   </tr>
 </table>
 
