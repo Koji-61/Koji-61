@@ -15,7 +15,7 @@
 
 ---
 
-## About me
+## About me!
 
 I am **Koray Erbas**, and I am interested in turning ideas into real, useful applications.
 
