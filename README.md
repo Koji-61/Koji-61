@@ -28,7 +28,7 @@ I enjoy programming, exploring new technologies, and improving the way I write c
 
 ---
 
-## Tech Stack
+## Tech Stack!
 
 <div align="center">
 
