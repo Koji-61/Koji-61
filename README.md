@@ -1,13 +1,13 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&height=210&color=0:111827,45:2563EB,100:14B8A6&text=Koray%20Erbas&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=HTL%20Anichstra%C3%9Fe%20%7C%20Software%20Developer%20in%20Progress&descAlignY=58&descSize=17)
+![Header](https://capsule-render.vercel.app/api?type=waving&height=210&color=0:111827,45:2563EB,100:14B8A6&text=Koray%20Erbas&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=HTL%20Anichstrasse%20%7C%20Software%20Developer%20in%20Progress&descAlignY=58&descSize=17)
 
-### Hi, ich bin Koray
+### Hi, I'm Koray
 
-**17 Jahre alt, Schüler an der HTL Anichstraße und begeistert von Softwareentwicklung.**
+**17 years old, studying at HTL Anichstrasse and passionate about software development.**
 
 ![Age](https://img.shields.io/badge/Age-17-14B8A6?style=for-the-badge)
-![School](https://img.shields.io/badge/School-HTL%20Anichstra%C3%9Fe-2563EB?style=for-the-badge)
+![School](https://img.shields.io/badge/School-HTL%20Anichstrasse-2563EB?style=for-the-badge)
 ![Focus](https://img.shields.io/badge/Focus-Software%20Development-111827?style=for-the-badge)
 ![Profile Views](https://komarev.com/ghpvc/?username=Koji-61&style=for-the-badge&color=14b8a6)
 
@@ -17,14 +17,14 @@
 
 ## About me
 
-Ich bin **Koray Erbas** und interessiere mich dafür, wie aus Ideen echte Anwendungen werden.
+I am **Koray Erbas**, and I am interested in turning ideas into real, useful applications.
 
-Ich programmiere gerne, probiere neue Technologien aus und arbeite daran, meinen Code sauberer, verständlicher und professioneller zu machen.
+I enjoy programming, exploring new technologies, and improving the way I write clean, understandable, and professional code.
 
-- Ich besuche die **HTL Anichstraße**
-- Ich entwickle gerne kleine Tools, Webseiten und praktische Projekte
-- Ich interessiere mich besonders für **Webentwicklung**, **Backend**, **Datenbanken** und **Software Engineering**
-- Mein Ziel ist es, mit jedem Projekt besser zu werden und langfristig starke Software zu bauen
+- I study at **HTL Anichstrasse**
+- I enjoy building small tools, websites, and practical projects
+- I am especially interested in **web development**, **backend systems**, **databases**, and **software engineering**
+- My goal is to improve with every project and build strong software over time
 
 ---
 
@@ -57,19 +57,19 @@ Ich programmiere gerne, probiere neue Technologien aus und arbeite daran, meinen
 <table>
   <tr>
     <td><strong>Websites</strong></td>
-    <td>Moderne, übersichtliche Webseiten mit sauberem HTML, CSS und JavaScript.</td>
+    <td>Modern, clear websites built with clean HTML, CSS, and JavaScript.</td>
   </tr>
   <tr>
     <td><strong>Backend Logic</strong></td>
-    <td>Logik, Datenverarbeitung und Anwendungen mit Java, PHP oder Python.</td>
+    <td>Application logic, data processing, and backend features with Java, PHP, or Python.</td>
   </tr>
   <tr>
     <td><strong>Databases</strong></td>
-    <td>Strukturierte Datenmodelle und Abfragen mit MySQL.</td>
+    <td>Structured data models and database queries with MySQL.</td>
   </tr>
   <tr>
     <td><strong>Projects</strong></td>
-    <td>Kleine Ideen, die ich Schritt für Schritt in funktionierende Software verwandle.</td>
+    <td>Small ideas that I turn step by step into working software.</td>
   </tr>
 </table>
 
@@ -78,10 +78,10 @@ Ich programmiere gerne, probiere neue Technologien aus und arbeite daran, meinen
 ## Current Focus
 
 ```text
-Learning      Java, PHP, MySQL, Webentwicklung und saubere Projektstruktur
-Building      Praktische Projekte, Tools und Webseiten
-Improving     Codequalität, Debugging, Logik und Design
-Mindset       Lernen, bauen, testen, verbessern
+Learning      Java, PHP, MySQL, web development, and clean project structure
+Building      Practical projects, tools, and websites
+Improving     Code quality, debugging, logic, and design
+Mindset       Learn, build, test, improve
 ```
 
 ---
@@ -101,7 +101,7 @@ Mindset       Lernen, bauen, testen, verbessern
 
 <div align="center">
 
-### Code ist für mich eine Möglichkeit, Ideen wirklich nutzbar zu machen.
+### Code is my way of turning ideas into something people can actually use.
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:14B8A6,55:2563EB,100:111827)
 
