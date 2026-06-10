@@ -15,7 +15,7 @@
 
 ---
 
-## About me!
+## About me
 
 I am **Koray Erbas**, and I am interested in turning ideas into real, useful applications.
 
@@ -28,7 +28,7 @@ I enjoy programming, exploring new technologies, and improving the way I write c
 
 ---
 
-## Tech Stack!
+## Tech Stack
 
 <div align="center">
 
