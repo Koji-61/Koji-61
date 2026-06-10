@@ -9,6 +9,7 @@
 ![Age](https://img.shields.io/badge/Age-17-14B8A6?style=for-the-badge)
 ![School](https://img.shields.io/badge/School-HTL%20Anichstra%C3%9Fe-2563EB?style=for-the-badge)
 ![Focus](https://img.shields.io/badge/Focus-Software%20Development-111827?style=for-the-badge)
+![Open to Learning](https://img.shields.io/badge/Open%20to-Learning%20%26%20Building-0F766E?style=for-the-badge)
 ![Profile Views](https://komarev.com/ghpvc/?username=Koji-61&style=for-the-badge&color=14b8a6)
 
 </div>
