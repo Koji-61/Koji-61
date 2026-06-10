@@ -86,6 +86,17 @@ Mindset       Lernen, bauen, testen, verbessern
 
 ---
 
+## Workflow
+
+```text
+Plan      Idee verstehen und kleine Schritte festlegen
+Build     Erst funktional machen, dann sauber verbessern
+Test      Fehler suchen, Verhalten prüfen, aus Bugs lernen
+Polish    Design, Struktur und Lesbarkeit abrunden
+```
+
+---
+
 ## Values
 
 <div align="center">
