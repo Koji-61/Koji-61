@@ -1,13 +1,13 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&height=210&color=0:111827,45:2563EB,100:14B8A6&text=Koray%20Erbas&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=HTL%20Anichstrasse%20%7C%20Software%20Developer%20in%20Progress&descAlignY=58&descSize=17)
+![Header](https://capsule-render.vercel.app/api?type=waving&height=210&color=0:111827,45:2563EB,100:14B8A6&text=Koray%20Erbas&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=HTL%20Anichstra%C3%9Fe%20%7C%20Software%20Developer%20in%20Progress&descAlignY=58&descSize=17)
 
 ### Hi, I'm Koray
 
-**17 years old, studying at HTL Anichstrasse and passionate about software development.**
+**17 years old, studying at HTL Anichstraße and passionate about software development.**
 
 ![Age](https://img.shields.io/badge/Age-17-14B8A6?style=for-the-badge)
-![School](https://img.shields.io/badge/School-HTL%20Anichstrasse-2563EB?style=for-the-badge)
+![School](https://img.shields.io/badge/School-HTL%20Anichstra%C3%9Fe-2563EB?style=for-the-badge)
 ![Focus](https://img.shields.io/badge/Focus-Software%20Development-111827?style=for-the-badge)
 ![Profile Views](https://komarev.com/ghpvc/?username=Koji-61&style=for-the-badge&color=14b8a6)
 
@@ -21,7 +21,7 @@ I am **Koray Erbas**, and I am interested in turning ideas into real, useful app
 
 I enjoy programming, exploring new technologies, and improving the way I write clean, understandable, and professional code.
 
-- I study at **HTL Anichstrasse**
+- I study at **HTL Anichstraße**
 - I enjoy building small tools, websites, and practical projects
 - I am especially interested in **web development**, **backend systems**, **databases**, and **software engineering**
 - My goal is to improve with every project and build strong software over time
